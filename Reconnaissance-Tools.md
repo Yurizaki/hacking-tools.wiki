@@ -1,5 +1,5 @@
-| Tool | Methodology | Cmd/Online | Stage | Info |
-| ------ | ------ | ------ | ------ | ------ |
+| Tool | Methodology | Cmd/Online | Info |
+| ------ | ------ | ------ | ------ |
 | Bluto | Finding subdomains
 | [Breach-parse] | Data breaches
 | [Builtwith] | Fingerprinting | Online
