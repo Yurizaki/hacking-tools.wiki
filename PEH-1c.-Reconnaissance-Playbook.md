@@ -19,15 +19,17 @@ Identify and validate any possible subdomains of the target that could be used a
 
 # Hostsite/server Fingerprinting
 Identify what technologies the platform is running & what versions of those technologies are  
-Builtwith
+* Builtwith
 * __Burpsuite__
 * Foxyproxy
 * Nmap
 * Netcat
 * __Wappalyzer__
-WhatWeb
-# Look for any data breaches related to the site and or sites users
-__Breach-parse* __
+* WhatWeb
+
+# Data breaches
+Look for any data breaches related to the site and or sites users
+* __Breach-parse__
 * HaveIBeenPwned
 * Owasp Amass
 * Weleakinfo
