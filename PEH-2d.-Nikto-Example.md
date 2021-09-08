@@ -1,5 +1,7 @@
 # Vulnerability Scanning
-An example Nikto scan. Good for basic scanning, but can be easily blocked. Does Directory busting for us.
+An example Nikto scan. Good for basic scanning, but can be easily blocked. 
+
+Does Directory busting for us.
 Detecting the server technology and version, OS, port info. Can notify technology thats outdated and what the technology could be vulnerable to.... especially remote vulnerabilities... which can be findings
 
 * Notice
