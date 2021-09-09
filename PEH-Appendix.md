@@ -1,4 +1,8 @@
-#Famous Attacks
+# Tools worthy of purchase
+* Burp suite
+* Nessus
+
+# Famous Attacks
 * Wannacry - Eternal Blue (M.S. 17 0 1 0)
   * Utilised a flaw within SMB
 
