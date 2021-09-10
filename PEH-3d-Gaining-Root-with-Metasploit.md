@@ -34,6 +34,7 @@ Using the run or exploit command execute the exploit
 
 Notice however that the exploit fails, it attempts to connect and opens various sessions, but all seem to get "Reason Died" and the exploit fails.
 * Remember before the payload we are using (linux/x86/meterpreter/reverse_tcp)
+
 ![image](https://user-images.githubusercontent.com/8808090/132909636-385c9df8-3331-41ed-945e-f7c6832fb73d.png)
 
 # Modify the payload
