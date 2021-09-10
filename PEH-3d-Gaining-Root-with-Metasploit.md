@@ -14,6 +14,7 @@ Open metaploit
 * msfconsole
 
 From our research we found out that the target is running a version of Redhat Linux, therefore we know to use the second trans2open module in this list from metasploit
+
 ![image](https://user-images.githubusercontent.com/8808090/132908259-8be945be-bd9f-4f53-8edb-a7dcdb6b9008.png)
 
 # Configure the tool
@@ -21,9 +22,11 @@ From our research we found out that the target is running a version of Redhat Li
 * Notice the RHOSTS is not set (the target to exploit)
 * Notice LHOST (our machine) and LPORT (the port being opened) Ensure the LHOST is the IP of your machine.
 * Under target notice what exploits are available to run
+
 ![image](https://user-images.githubusercontent.com/8808090/132909243-8326f92f-c49d-43bb-b133-327bc6c6affb.png)
 
 Set the target host and confirm the RHOSTS is set appropriatly, confirm what exploits are available.
+
 ![image](https://user-images.githubusercontent.com/8808090/132909518-7afa51a3-862c-4de0-9ca8-d016268d1a7e.png)
 
 # Run the exploit
@@ -35,10 +38,13 @@ Notice however that the exploit fails, it attempts to connect and opens various 
 
 # Modify the payload
 Modify the payload using set payload, using tab autocomplete you can see all the different types of payloads available for this type of exploit.
+
 ![image](https://user-images.githubusercontent.com/8808090/132909994-e5ed5f56-1fef-4b74-9251-7b81471f7dbd.png)
 
 # Successfully Exploit
 Now rerunning the exploit should allow us to connect to the target machine, and typing out commands shows us that we are no root user on the targets machine.
+
 ![image](https://user-images.githubusercontent.com/8808090/132910106-514f6554-2afc-4d00-9cf7-c333545beec5.png)
 
+# FYI
 Port 4444 is a default meterpreter port - Antivirus will most likely identify that immediatly
