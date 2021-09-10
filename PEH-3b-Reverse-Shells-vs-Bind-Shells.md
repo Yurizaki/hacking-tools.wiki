@@ -4,7 +4,7 @@
 * Reverses shell is when a victim connects to us.
   * A victim connects to us, taget connects to attackbox.
   * nc -lvp 4444
-    * __N__et__C__at Listening Verbose on Port 4444 
+    * **N**etCat Listening Verbose on Port 4444 
 
 Most common shell is  reverse shell. Using a tool called netcat. 
 
