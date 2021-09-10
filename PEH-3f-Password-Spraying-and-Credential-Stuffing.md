@@ -21,6 +21,9 @@ Breached credentials get dumped online, a tool can be used to search through the
 
 * In Intruder go to positions and clear all default positions
 * highlight the email and password fields and add as parameters
+* There are different attack types
+  * Most common is Sniper (one param) 
+  * Pitchfork (2 params)
 
 ![image](https://user-images.githubusercontent.com/8808090/132920192-45610ca6-1a55-4b7d-bf4d-b90332e792d1.png)
 
