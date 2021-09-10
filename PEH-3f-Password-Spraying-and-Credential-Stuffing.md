@@ -36,6 +36,19 @@ Breached credentials get dumped online, a tool can be used to search through the
 
 ![image](https://user-images.githubusercontent.com/8808090/132920669-3982309a-4036-40be-8ca8-9700323afd46.png)
 
+* When commencing the attack a we can see the status code (always check for status code changes)
+* The payload size (a significant change in size can mean a login) 
+* We can also see the response and request at the bottom, we can see the raw html and js code or a preview of the response.
+* Any items we add to the grep is added as a column and ticked if a match is found.
 
+![image](https://user-images.githubusercontent.com/8808090/132920836-0d5966c8-f873-4075-ab25-517132323a47.png)
 
 # Password spraying
+Using known usernames without knowing a known password.
+
+The only downside, you are mostly attacking AD accounts and so you may possibly lock accounts out. If you're performing a pentest you want to ensure you don't lock users out.
+
+The process is the same, except instead of 2 params, you would only have 1 param for the username and 1 word list of usernames, Then for the password you could type common passwords in and run the attack. Wait a while before running the same attack so you don't lock users out.
+
+# FYI
+Credential stuffing and Password spraying are the most common ways to break into a service.
